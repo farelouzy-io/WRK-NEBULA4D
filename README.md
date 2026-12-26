@@ -65,7 +65,7 @@ apk add python3 py3-pip py3-virtualenv wrk curl
 ## Install
 ```bash
 git clone https://github.com/farelouzy-io/WRK-NEBULA4D.git
-cd NEBULA4DEEP
+cd WRK-NEBULA4D
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
