@@ -92,7 +92,7 @@ Open:
 
 ## Project structure
 ```text
-NEBULA4DEEP/
+WRK-NEBULA4D/
 ├── main.py
 ├── core/
 │   ├── dashboard.py
